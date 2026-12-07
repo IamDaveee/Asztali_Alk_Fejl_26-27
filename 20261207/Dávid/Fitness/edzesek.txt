@@ -1,0 +1,12 @@
+Azonosito;Sportag;Eszkoz;Tipus;Intenzitas;Alapkaloria;ExtraAdat
+RUN-123;futas;futopad;kardio;8;450;145
+SWM-555;uszas;medence;kardio;5;500;150
+POW-999;powerlifting;eroallvany;sulyzos;9;600;8500
+STR-111;nyujtas;matrac;nyujtas;3;150;0
+CYC-456;kerekpar;orszaguti;kardio;7;400;130
+WL-777;sulyemeles;rud;sulyzos;10;550;12000
+HIBA123;futas;asfalt;kardio;5;300;140
+RUN-999;futas;futopad;kardio;5;80;130
+GYM-000;testepites;pad;sulyzos;7;400;40000
+ABC-123;foci;labda;csapat;6;500;120
+XYZ-888;box;zsak;kardio;11;600;160
