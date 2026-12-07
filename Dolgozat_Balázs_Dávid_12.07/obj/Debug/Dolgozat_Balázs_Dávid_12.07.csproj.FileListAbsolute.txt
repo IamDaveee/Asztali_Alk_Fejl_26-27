@@ -1,0 +1,7 @@
+C:\Users\balazs.david.420\source\repos\Dolgozat_Balázs_Dávid_12.07\bin\Debug\Dolgozat_Balázs_Dávid_12.07.exe.config
+C:\Users\balazs.david.420\source\repos\Dolgozat_Balázs_Dávid_12.07\bin\Debug\Dolgozat_Balázs_Dávid_12.07.exe
+C:\Users\balazs.david.420\source\repos\Dolgozat_Balázs_Dávid_12.07\bin\Debug\Dolgozat_Balázs_Dávid_12.07.pdb
+C:\Users\balazs.david.420\source\repos\Dolgozat_Balázs_Dávid_12.07\obj\Debug\Dolgozat_Balázs_Dávid_12.07.csproj.AssemblyReference.cache
+C:\Users\balazs.david.420\source\repos\Dolgozat_Balázs_Dávid_12.07\obj\Debug\Dolgozat_Balázs_Dávid_12.07.csproj.CoreCompileInputs.cache
+C:\Users\balazs.david.420\source\repos\Dolgozat_Balázs_Dávid_12.07\obj\Debug\Dolgozat_Balázs_Dávid_12.07.exe
+C:\Users\balazs.david.420\source\repos\Dolgozat_Balázs_Dávid_12.07\obj\Debug\Dolgozat_Balázs_Dávid_12.07.pdb
